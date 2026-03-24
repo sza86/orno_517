@@ -1,0 +1,12 @@
+{
+  "domain": "orno_517",
+  "name": "ORNO OR-WE-517 PRO",
+  "version": "2026.3.23.10",
+  "config_flow": true,
+  "iot_class": "local_polling",
+  "codeowners": [],
+  "requirements": [],
+  "loggers": [
+    "custom_components.orno_517"
+  ]
+}

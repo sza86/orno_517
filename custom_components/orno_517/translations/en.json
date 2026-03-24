@@ -1,0 +1,61 @@
+{
+  "title": "ORNO OR-WE-517 PRO",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add ORNO OR-WE-517",
+        "description": "Enter the TCP↔RS485 gateway connection settings for the ORNO meter.",
+        "data": {
+          "host": "Gateway IP address",
+          "port": "TCP port",
+          "unit_id": "Unit ID / Modbus address",
+          "name": "Device name"
+        }
+      },
+      "read_options": {
+        "title": "Choose registers and polling interval",
+        "description": "Select which values should be read. Fewer sensors mean less bus load.",
+        "data": {
+          "selected_sensors": "Read sensors",
+          "scan_interval": "Polling interval (s)",
+          "timeout": "Connection timeout (s)"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure connection",
+        "description": "Change gateway connection parameters and the meter Modbus address.",
+        "data": {
+          "host": "Gateway IP address",
+          "port": "TCP port",
+          "unit_id": "Unit ID / Modbus address",
+          "name": "Device name"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot open a TCP connection to the gateway",
+      "modbus_no_response": "The gateway responds, but the meter does not return valid Modbus data",
+      "no_sensors_selected": "Select at least one sensor"
+    },
+    "abort": {
+      "already_configured": "This device is already configured",
+      "reconfigure_successful": "Configuration was updated"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Read options",
+        "description": "Change the interval, timeout and selected sensors here. Use Reconfigure to change connection parameters.",
+        "data": {
+          "selected_sensors": "Read sensors",
+          "scan_interval": "Polling interval (s)",
+          "timeout": "Connection timeout (s)"
+        }
+      }
+    },
+    "error": {
+      "no_sensors_selected": "Select at least one sensor"
+    }
+  }
+}

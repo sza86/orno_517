@@ -1,0 +1,61 @@
+{
+  "title": "ORNO OR-WE-517 PRO",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dodaj ORNO OR-WE-517",
+        "description": "Wprowadź dane połączenia do bramki TCP↔RS485 współpracującej z licznikiem ORNO.",
+        "data": {
+          "host": "Adres IP bramki",
+          "port": "Port TCP",
+          "unit_id": "Unit ID / adres Modbus",
+          "name": "Nazwa urządzenia"
+        }
+      },
+      "read_options": {
+        "title": "Wybierz odczyty i interwał",
+        "description": "Zaznacz, które parametry mają być odczytywane. Im mniej sensorów wybierzesz, tym mniejsze będzie obciążenie łącza.",
+        "data": {
+          "selected_sensors": "Odczytywane sensory",
+          "scan_interval": "Interwał odczytu (s)",
+          "timeout": "Timeout połączenia (s)"
+        }
+      },
+      "reconfigure": {
+        "title": "Skonfiguruj ponownie połączenie",
+        "description": "Zmień parametry połączenia do bramki, adres Modbus licznika.",
+        "data": {
+          "host": "Adres IP bramki",
+          "port": "Port TCP",
+          "unit_id": "Unit ID / adres Modbus",
+          "name": "Nazwa urządzenia"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie można otworzyć połączenia TCP z bramką",
+      "modbus_no_response": "Bramka odpowiada, ale licznik nie zwraca poprawnych danych Modbus",
+      "no_sensors_selected": "Wybierz co najmniej jeden sensor"
+    },
+    "abort": {
+      "already_configured": "To urządzenie jest już skonfigurowane",
+      "reconfigure_successful": "Konfiguracja została zaktualizowana"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje odczytu",
+        "description": "Tutaj zmienisz interwał, timeout i listę odczytywanych sensorów. Parametry połączenia zmienisz przez „Skonfiguruj ponownie”.",
+        "data": {
+          "selected_sensors": "Odczytywane sensory",
+          "scan_interval": "Interwał odczytu (s)",
+          "timeout": "Timeout połączenia (s)"
+        }
+      }
+    },
+    "error": {
+      "no_sensors_selected": "Wybierz co najmniej jeden sensor"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">ORNO OR-WE-517 PRO by sza86</title>
+  <desc id="desc">Baner integracji Home Assistant z licznikiem ORNO OR-WE-517.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <g opacity="0.12">
+    <circle cx="1040" cy="70" r="130" fill="#ffffff"/>
+    <circle cx="1120" cy="250" r="100" fill="#ffffff"/>
+  </g>
+  <g transform="translate(56 56)" filter="url(#shadow)">
+    <rect x="0" y="0" width="180" height="208" rx="24" fill="#0b1220" stroke="#60a5fa" stroke-width="3"/>
+    <rect x="22" y="22" width="136" height="72" rx="12" fill="#111827" stroke="#93c5fd" stroke-width="2"/>
+    <text x="90" y="68" text-anchor="middle" font-size="28" font-family="Arial, Helvetica, sans-serif" fill="#e5f3ff" font-weight="700">kWh</text>
+    <circle cx="48" cy="128" r="8" fill="#22c55e"/>
+    <circle cx="90" cy="128" r="8" fill="#38bdf8"/>
+    <circle cx="132" cy="128" r="8" fill="#f59e0b"/>
+    <path d="M36 168 H144" stroke="#93c5fd" stroke-width="6" stroke-linecap="round"/>
+    <path d="M54 194 H126" stroke="#60a5fa" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(280 72)">
+    <text x="0" y="0" font-size="52" font-family="Arial, Helvetica, sans-serif" fill="#ffffff" font-weight="800">ORNO OR-WE-517 PRO</text>
+    <text x="0" y="48" font-size="24" font-family="Arial, Helvetica, sans-serif" fill="#cbd5e1">Stabilna integracja Home Assistant 2026.x • Modbus TCP ↔ RS485</text>
+    <rect x="0" y="84" width="400" height="8" rx="4" fill="url(#accent)"/>
+    <text x="0" y="140" font-size="26" font-family="Arial, Helvetica, sans-serif" fill="#e2e8f0">Konfigurowalne odczyty • Interwał z UI • Reconfigure • by sza86</text>
+    <g transform="translate(0 178)">
+      <rect x="0" y="0" width="178" height="44" rx="22" fill="#0b1220" stroke="#22c55e" stroke-width="2"/>
+      <text x="89" y="29" text-anchor="middle" font-size="22" font-family="Arial, Helvetica, sans-serif" fill="#dcfce7" font-weight="700">HA 2026 READY</text>
+      <rect x="196" y="0" width="162" height="44" rx="22" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
+      <text x="277" y="29" text-anchor="middle" font-size="22" font-family="Arial, Helvetica, sans-serif" fill="#e0f2fe" font-weight="700">UI SELECT</text>
+      <rect x="376" y="0" width="148" height="44" rx="22" fill="#0b1220" stroke="#f59e0b" stroke-width="2"/>
+      <text x="450" y="29" text-anchor="middle" font-size="22" font-family="Arial, Helvetica, sans-serif" fill="#fef3c7" font-weight="700">sza86</text>
+    </g>
+  </g>
+</svg>

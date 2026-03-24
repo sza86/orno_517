@@ -1,0 +1,7 @@
+{
+  "name": "ORNO OR-WE-517 PRO",
+  "render_readme": true,
+  "homeassistant": "2026.3.0",
+  "domains": ["orno_517"],
+  "country": ["PL"]
+}
